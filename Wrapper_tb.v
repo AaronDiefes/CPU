@@ -58,6 +58,7 @@ module Wrapper_tb #(parameter FILE = "nop");
 	reg[9:0] num_cycles = DEFAULT_CYCLES;
 	reg[15*8:0] exp_text;
 	reg null;
+	integer reg_to_test = 0;
 
 	// Connect the reg to test to the for loop
 	assign rs1_test = reg_to_test;
@@ -76,8 +77,7 @@ module Wrapper_tb #(parameter FILE = "nop");
 
 	// Metadata
 	integer errors = 0,
-			cycles = 0,
-			reg_to_test = 0;
+			cycles = 0;
 
 	// Main Processing Unit
 	processor CPU(.clock(clock), .reset(reset), 
